@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iris Species Classifier</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Iris Species Classifier</h1>
+      <p class="subtitle">Classifies flowers as <strong>0 = setosa</strong>, <strong>1 = versicolor</strong>, or <strong>2 = virginica</strong>.</p>
+    </header>
+
+    <form id="predict-form" class="card">
+      <div class="grid">
+        <div class="field">
+          <label for="f_0">sepal length (cm)</label>
+          <input id="f_0" type="number" step="any" required />
+        </div>
+        <div class="field">
+          <label for="f_1">sepal width (cm)</label>
+          <input id="f_1" type="number" step="any" required />
+        </div>
+        <div class="field">
+          <label for="f_2">petal length (cm)</label>
+          <input id="f_2" type="number" step="any" required />
+        </div>
+        <div class="field">
+          <label for="f_3">petal width (cm)</label>
+          <input id="f_3" type="number" step="any" required />
+        </div>
+      </div>
+      <div class="actions">
+        <button type="submit">Predict Species</button>
+        <button type="button" id="sample-btn" class="secondary">Fill Sample Values</button>
+      </div>
+    </form>
+
+    <section id="result" class="card hidden" aria-live="polite">
+      <h2>Prediction</h2>
+      <div id="pred-value" class="big-value">—</div>
+    </section>
+
+    <section id="error" class="card error hidden" role="alert"></section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
